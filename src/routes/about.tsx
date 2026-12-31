@@ -8,13 +8,13 @@ import cherries from "@/assets/coffee-harvest-photo.jpg.asset.json";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Tropivara — Indonesian Green Coffee Supplier" },
-      { name: "description", content: "Who Tropivara is, how we work with business buyers, and our commitment to transparent product information." },
+      { title: "Coffee Exporter Indonesia | Tropivara" },
+      { name: "description", content: "Tropivara supplies Indonesian green coffee beans from eight origins for wholesalers, roasters and manufacturers, with export enquiries by email or WhatsApp." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://tropivaraindocoffee.lovable.app/about" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:title", content: "About Tropivara" },
-      { property: "og:description", content: "An Indonesian green coffee supplier for wholesalers, roasters and coffee manufacturers." },
+      { property: "og:title", content: "Coffee Exporter Indonesia | Tropivara" },
+      { property: "og:description", content: "An Indonesian green coffee supplier and exporter serving wholesalers, roasters and manufacturers." },
     ],
     links: [{ rel: "canonical", href: "https://tropivaraindocoffee.lovable.app/about" }],
   }),

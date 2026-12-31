@@ -8,13 +8,13 @@ import { InquiryCta } from "@/components/site/InquiryCta";
 export const Route = createFileRoute("/origins")({
   head: () => ({
     meta: [
-      { title: "Coffee Origins — Java, Sumatra & Flores | Tropivara" },
-      { name: "description", content: "The eight Indonesian origins in Tropivara's green coffee catalogue, with species, altitude and available products." },
+      { title: "Indonesian Coffee Origins | Java, Sumatra & Flores" },
+      { name: "description", content: "Explore Indonesian coffee beans from eight origins, including Sumatra coffee from Gayo and Pagar Alam and coffees from Java and Flores." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://tropivaraindocoffee.lovable.app/origins" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:title", content: "Tropivara Coffee Origins" },
-      { property: "og:description", content: "Excelsa, Arabica and Robusta origins across Java, Sumatra and Flores." },
+      { property: "og:title", content: "Indonesian Coffee Origins | Tropivara" },
+      { property: "og:description", content: "Excelsa, Arabica and Robusta coffee from eight Indonesian origins across Java, Sumatra and Flores." },
     ],
     links: [{ rel: "canonical", href: "https://tropivaraindocoffee.lovable.app/origins" }],
   }),

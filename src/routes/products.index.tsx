@@ -9,13 +9,13 @@ import { getOrigin, origins, products, type Species } from "@/data/products";
 export const Route = createFileRoute("/products/")({
   head: () => ({
     meta: [
-      { title: "Green Coffee Catalogue — Tropivara" },
-      { name: "description", content: "Fifteen green coffee products from eight Indonesian origins: Excelsa from Wonosalam, Arabica from Gayo, Ijen, Flores and Arjuno, Robusta from Temanggung, Dampit and Pagar Alam." },
+      { title: "Indonesian Green Coffee Beans | Tropivara Products" },
+      { name: "description", content: "Explore 15 green coffee bean lots from eight Indonesian origins: Excelsa, Arabica and Robusta, with product specifications and availability confirmed on enquiry." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://tropivaraindocoffee.lovable.app/products" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:title", content: "Tropivara Green Coffee Catalogue" },
-      { property: "og:description", content: "Specifications for every Excelsa, Arabica and Robusta product. Pricing on quotation." },
+      { property: "og:title", content: "Indonesian Green Coffee Beans | Tropivara" },
+      { property: "og:description", content: "Product details for Tropivara's Excelsa, Arabica and Robusta green coffee lots from eight origins." },
     ],
     links: [{ rel: "canonical", href: "https://tropivaraindocoffee.lovable.app/products" }],
   }),

@@ -13,7 +13,7 @@ const en = {
   home: {
     eyebrow: "Indonesian green coffee · B2B export supply",
     title: "Green coffee from Indonesia's origins, for the businesses that roast it.",
-    lead: "Tropivara supplies and exports Arabica, Robusta and Excelsa green coffee beans to international markets — with accurate product information and flexible order arrangements.",
+    lead: "As an Indonesia coffee supplier, Tropivara supplies and exports Arabica, Robusta and Excelsa green coffee beans to international markets — with accurate product information and flexible order arrangements.",
     introEyebrow: "Who we are", introTitle: "Tropical origins, global value.",
     introBody: "Tropivara works with local partners across Indonesia's coffee-producing regions to connect the diversity of Indonesian coffee with the needs of the global coffee industry — prioritising accurate product information, responsive communication and flexible order arrangements.",
     featuredEyebrow: "Featured products", featuredTitle: "From the current catalogue",
@@ -35,7 +35,7 @@ const en = {
   },
   about: {
     eyebrow: "About Tropivara", title: "Indonesian green coffee, for global markets.",
-    lead: "Tropivara Indonesia focuses on the supply and export of Arabica, Robusta and Excelsa green coffee beans to international markets.",
+    lead: "Tropivara Indonesia is an Indonesian green coffee supplier and exporter, offering Arabica, Robusta and Excelsa beans to international markets.",
     paragraphs: [
       "By showcasing the diversity of Indonesian coffee, Tropivara works with local partners in various coffee-producing regions to connect Indonesia's coffee potential with the needs of the global coffee industry.",
       "We understand that every coffee business has different needs, preferences and sourcing considerations. Therefore, Tropivara prioritises accurate product information, responsive communication and flexible order arrangements in line with mutual needs and agreements. This approach is the foundation for building professional and trusted business relationships.",
@@ -177,7 +177,7 @@ const id: Dict = {
   home: {
     eyebrow: "Kopi hijau Indonesia · Pasokan ekspor B2B",
     title: "Kopi hijau dari daerah asal Indonesia, untuk bisnis yang menyangrainya.",
-    lead: "Tropivara memasok dan mengekspor biji kopi hijau Arabika, Robusta, dan Excelsa ke pasar internasional — dengan informasi produk yang akurat dan pengaturan pesanan yang fleksibel.",
+    lead: "Sebagai pemasok green bean kopi Indonesia, Tropivara memasok dan mengekspor biji kopi hijau Arabika, Robusta, dan Excelsa ke pasar internasional — dengan informasi produk yang akurat dan pengaturan pesanan yang fleksibel.",
     introEyebrow: "Siapa kami", introTitle: "Tropical origins, global value.",
     introBody: "Tropivara bekerja sama dengan mitra lokal di berbagai daerah penghasil kopi Indonesia untuk menghubungkan keberagaman kopi Indonesia dengan kebutuhan industri kopi global — mengutamakan informasi produk yang akurat, komunikasi yang responsif, dan pengaturan pesanan yang fleksibel.",
     featuredEyebrow: "Produk unggulan", featuredTitle: "Dari katalog terbaru",
@@ -199,7 +199,7 @@ const id: Dict = {
   },
   about: {
     eyebrow: "Tentang Tropivara", title: "Kopi hijau Indonesia, untuk pasar global.",
-    lead: "Tropivara Indonesia berfokus pada pasokan dan ekspor biji kopi hijau Arabika, Robusta, dan Excelsa ke pasar internasional.",
+    lead: "Tropivara Indonesia adalah pemasok dan eksportir kopi hijau Indonesia, yang menawarkan biji Arabika, Robusta, dan Excelsa ke pasar internasional.",
     paragraphs: [
       "Dengan menampilkan keberagaman kopi Indonesia, Tropivara bekerja sama dengan mitra lokal di berbagai daerah penghasil kopi untuk menghubungkan potensi kopi Indonesia dengan kebutuhan industri kopi global.",
       "Kami memahami bahwa setiap bisnis kopi memiliki kebutuhan, preferensi, dan pertimbangan pengadaan yang berbeda. Karena itu, Tropivara mengutamakan informasi produk yang akurat, komunikasi yang responsif, dan pengaturan pesanan yang fleksibel sesuai kebutuhan dan kesepakatan bersama. Pendekatan ini menjadi fondasi untuk membangun hubungan bisnis yang profesional dan tepercaya.",
